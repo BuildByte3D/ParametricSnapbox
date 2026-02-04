@@ -19,7 +19,7 @@ This project requires **BOSL2** (Belfry OpenSCAD Library 2).
 
 ```bash
 # Clone this repository with BOSL2 submodule
-git clone --recursive <your-parametricSnapbox-repo-url>
+git clone --recursive https://github.com/BuildByte3D/ParametricSnapbox.git
 
 # Or if already cloned, initialize the submodule
 git submodule update --init --recursive
